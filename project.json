@@ -1,0 +1,15 @@
+{
+  "name": "surfer模版",
+  "description": "快速开始",
+  "version": "v0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  }
+}
