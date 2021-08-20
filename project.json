@@ -1,7 +1,7 @@
 {
-  "name": "surfer模版",
+  "name": "对话式课程模版",
   "description": "快速开始",
-  "version": "v0.0.1",
+  "version": "0.0.1",
   "main": "main",
   "input": "src",
   "output": "out",
