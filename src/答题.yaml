@@ -97,9 +97,6 @@ $schema: Dialog
         选项:
           - 选项1
           - 选项2
-            
-          
-    - CourseFinished:    
 
     - Utterance:
         name: 毛毛

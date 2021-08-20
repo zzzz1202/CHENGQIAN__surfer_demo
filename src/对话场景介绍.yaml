@@ -102,7 +102,7 @@ $schema: Dialog
         
     - 内嵌:
         链接: https://player.bilibili.com/player.html?aid=842447938&bvid=BV1g54y1C7qf&cid=243781191&page=1
-    
+          #内嵌语法可以插入各种图片、视频、表格、文章、实操工具、石墨在线编辑文档等
     - 发言:
         谁: 毛毛
         说:
@@ -128,4 +128,8 @@ $schema: Dialog
         - Bingo🎉
         - 这样，我们可以实现沉浸式教学了！
         
-    - 转到: main
+    - 完课:    #统计完课率
+    - 结束:    #整个完课的endding语法
+    
+        
+
