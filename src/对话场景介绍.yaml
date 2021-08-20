@@ -14,13 +14,13 @@ $schema: Dialog
       等级: 1
       
   人物列表:
-    - 姓名: 毛毛  #第一个人物昵称
+    - 姓名: 毛毛  
       地址: https://static.cleword.cn/images/RdCf9XQP1lvcUE_rJkcFN.png
-                #图片可以通过上方工具栏的图片功能上传
-    - 姓名: 大乾  #第二个人物昵称
-      方向: right   #定位该人物为右侧弹出
+                
+    - 姓名: 大乾  
+      方向: right   
       地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
-                  #图片可以通过上方工具栏的图片功能上传
+                 
                   
   内容:
     
@@ -29,7 +29,7 @@ $schema: Dialog
         等级: 1
   
     - 发言:
-        谁: 亮亮
+        谁: 毛毛
         说:
         - 这个一个对话的示例
         - 支持全量的 markdown 语法
@@ -76,7 +76,7 @@ $schema: Dialog
         等级: 1
           
     - 发言:
-        谁: 亮亮
+        谁: 毛毛
         说:
         - 也可以在对话中展示图片
     - 图片:
@@ -91,7 +91,7 @@ $schema: Dialog
         出处: 刘克亮
         
     - 发言:
-        谁: 亮亮
+        谁: 毛毛
         说:
         - 👆引用一句经典
         - 再播放一段视频⏯
@@ -104,7 +104,7 @@ $schema: Dialog
         链接: https://player.bilibili.com/player.html?aid=842447938&bvid=BV1g54y1C7qf&cid=243781191&page=1
     
     - 发言:
-        谁: 亮亮
+        谁: 毛毛
         说:
         - 我还可以嵌入一个网站
         - 比如，我们现在嵌入一个在线表格工具网站（维格表）
@@ -112,17 +112,17 @@ $schema: Dialog
     - 内嵌:
         链接: https://vika.cn/share/shrRkApWqbCaJdtfygQS0
     - 发言:
-        谁: 亮亮
+        谁: 毛毛
         说:
         - 又比如，我们现在嵌入一个量化交易的实操工具
         - 点击运行，得到老师教的量化模式的回测结果
     - 内嵌:
         链接: https://prod.pandateacher.com/web/fortrader-web/#/mock?template=macd_advance 
     - 发言:
-        谁: 谢宇恒
+        谁: 大乾
         说:
         - 有了这个功能，我们是不是就可以边对话，边教别人操作一些网站，或者使用一些工具？
     - 发言:
-        谁: 亮亮
+        谁: 毛毛
         说:
         - Bingo🎉
