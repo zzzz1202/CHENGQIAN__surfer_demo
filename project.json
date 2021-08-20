@@ -5,6 +5,7 @@
   "main": "main",
   "input": "src",
   "output": "out",
+  "cover": "https://static.cleword.cn/images/1-kWC_ANj_B4RIwApOs59.png",
   "schema": {
     "url": "https://surfer-modelling.cleword.cn/schema"
   },
