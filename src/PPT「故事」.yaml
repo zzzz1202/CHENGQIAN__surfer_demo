@@ -2,7 +2,9 @@ $schema: Slideshow
 
 幻灯片:
   标题: PPT
-
+  
+  脚标: true
+  
   内容:
 
     - 文本: |
