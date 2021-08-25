@@ -5,12 +5,12 @@
   "main": "main",
   "input": "src",
   "output": "out",
-  "cover": "https://static.cleword.cn/images/1-kWC_ANj_B4RIwApOs59.png",
   "schema": {
     "url": "https://surfer-modelling.cleword.cn/schema"
   },
   "system": {
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
-  }
+  },
+  "cover": "https://static.cleword.cn/uploads/d81de50c/FmJ8sBIynAyzdPcfRjjR5.png"
 }
