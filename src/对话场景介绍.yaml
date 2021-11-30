@@ -112,13 +112,6 @@ $schema: Dialog
     - 内嵌:
         链接: https://vika.cn/share/shrRkApWqbCaJdtfygQS0
     - 发言:
-        谁: 毛毛
-        说:
-        - 又比如，我们现在嵌入一个量化交易的实操工具
-        - 点击运行，得到老师教的量化模式的回测结果
-    - 内嵌:
-        链接: https://prod.pandateacher.com/web/fortrader-web/#/mock?template=macd_advance 
-    - 发言:
         谁: 大乾
         说:
         - 有了这个功能，我们是不是就可以边对话，边教别人操作一些网站，或者使用一些工具？
