@@ -6,11 +6,11 @@
   "input": "src",
   "output": "out",
   "schema": {
-    "url": "https://surfer-modelling.cleword.cn/schema"
+    "url": "https://cleword.cn/modelling/surfer/schema"
   },
   "system": {
     "name": "Surfer",
-    "url": "https://surfer.cleword.cn/#/system"
+    "url": "https://cleword.cn/client/surfer/#/system"
   },
   "cover": "https://static.cleword.cn/uploads/d81de50c/FmJ8sBIynAyzdPcfRjjR5.png"
 }
